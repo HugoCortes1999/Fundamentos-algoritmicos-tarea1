@@ -1,0 +1,18 @@
+RETO A:
+En este ejercicio práctico, una vez presionado el botón A se enciende toda la energía principal.
+Luego se puede presionar el botón B para abrir la puerta ya que en las instrucciones que nos da el ejercicio la alarma suena solo si B esta encendida antes que A y al encenderlo en ese orden no va a sonar la alarma.
+
+Paso 1: Encender A
+Paso 2: Encender B
+Paso 3: Abrir puerta
+
+RETO B:
+
+NOT( (15 MOD 4) + 2 == 5 ) OR ( 10 * 2 > 15 AND NOT(8 / 4 <= 1) )
+
+NOT ( (3) + 2 ==5) OR ( 10 * 2 > 15 AND NOT( 2 <= 1) )
+NOT ( 5 ==5) OR ( 20 > 15 AND NOT( 2 <= 1) )
+NOT ( TRUE) OR ( TRUE AND NOT FALSE)
+FALSE OR (TRUE AND TRUE)
+FALSE OR TRUE
+El resultado y la contraseña es: TRUE
